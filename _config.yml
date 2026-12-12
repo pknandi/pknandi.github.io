@@ -7,7 +7,11 @@ first_name: Pranjal
 middle_name: Kumar
 last_name: Nandi
 contact_note: >
-  Email is the best way to reach me. I am applying to Ph.D. programs for Fall 2027 and am happy to talk about research opportunities.
+  <div class="git-panel" id="contact">
+  <div class="git-copy"><p class="git-eyebrow">Get in touch</p><p class="git-lead">Always open to collaborations and new opportunities.</p></div>
+  <div class="git-actions"><a class="git-btn git-primary" href="mailto:pknandi130@gmail.com">Email me <i class="fa-solid fa-arrow-right"></i></a>
+  <a class="git-btn" href="/assets/pdf/Pranjal_Kumar_Nandi_CV.pdf" target="_blank" rel="noopener">Download CV <i class="fa-solid fa-arrow-down"></i></a></div>
+  </div>
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Pranjal Kumar Nandi is a machine learning engineer and researcher working on multimodal learning, vision–language models, and edge intelligence.
 footer_text: >
@@ -535,7 +539,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Zen+Kaku+Gothic+New:300,400,500,700|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:
