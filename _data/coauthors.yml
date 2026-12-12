@@ -1,6 +1,17 @@
 # Map a co-author's last name (lowercase) to first-name variants and a homepage URL;
-# matching authors are rendered as links on the publications page. Example:
-# "rahman":
-#   - firstname: ["AKM Mahbubur", "A. K. M. Mahbubur"]
-#     url: https://example.edu/~rahman
-{}
+# matching authors are rendered as links on the publications page.
+"rahman":
+  - firstname: ["AKM Mahbubur", "A K M Mahbubur", "A. K. M. Mahbubur"]
+    url: https://scholar.google.com/citations?user=qc0_e18AAAAJ
+
+"islam":
+  - firstname: ["Md Mofijul", "Md. Mofijul"]
+    url: https://scholar.google.com/citations?user=FYy4ZxYAAAAJ
+
+"chadha":
+  - firstname: ["Aman"]
+    url: https://scholar.google.com/citations?user=gPGQuBQAAAAJ
+
+"razzaque":
+  - firstname: ["Md Abdur", "Md. Abdur"]
+    url: https://scholar.google.com/citations?user=1yMUb7wAAAAJ

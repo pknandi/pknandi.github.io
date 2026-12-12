@@ -2,7 +2,7 @@
 layout: page
 title: Dishari
 description: An AI pathfinder robot pair (ground robot + drone)
-importance: 1
+importance: 2
 period: "2019"
 keywords: [Robotics, Computer Vision]
 category: undergraduate

@@ -12,7 +12,7 @@ category: research
 related_publications: true
 ---
 
-**Green Networking Research Group, University of Dhaka** · Jan 2020 – Jan 2022 · Advisor: Dr. Md. Abdur Razzaque
+**Green Networking Research Group, University of Dhaka** · Jan 2020 – Jan 2022 · Advisor: [Dr. Md. Abdur Razzaque](https://scholar.google.com/citations?user=1yMUb7wAAAAJ)
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">

@@ -241,44 +241,520 @@ body {
 
 // -----------------------------------------------------------------------------
 // Site override: Ph.D. application status line under the name on the home page.
+// Same visual language as the "get in touch" panel and research cards.
 // -----------------------------------------------------------------------------
 .phd-status {
   display: inline-flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 0.35rem;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-top: 0.6rem;
 }
 
-.phd-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.45rem 1rem;
-  border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--global-theme-color) 55%, transparent);
-  background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
-  color: var(--global-theme-color);
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-}
-
+.phd-pill,
 .phd-cv {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.45rem 1rem;
-  border-radius: 999px;
-  border: 1px solid var(--global-divider-color);
-  color: var(--global-text-color) !important;
-  font-size: 0.95rem;
+  gap: 0.75rem;
+  padding: 0.7rem 1.2rem;
+  font-size: 0.75rem;
   font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.phd-pill {
+  color: var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--global-theme-color) 30%, transparent);
+}
+
+.phd-mark {
+  width: 0.5rem;
+  height: 0.5rem;
+  flex: 0 0 auto;
+  background: var(--global-theme-color);
+}
+
+.phd-cv {
+  color: var(--global-text-color) !important;
+  border: 1px solid var(--global-text-color);
   text-decoration: none !important;
-  transition: all 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  i {
+    font-size: 0.75rem;
+  }
 
   &:hover {
-    border-color: var(--global-theme-color);
+    background: var(--global-text-color);
+    color: var(--global-bg-color) !important;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Site override: "selected research" cards on the home page.
+// Markup lives in _pages/about.md, data in _data/selected_research.yml.
+// -----------------------------------------------------------------------------
+.home-clear {
+  clear: both;
+}
+
+// Section header with a rule, shared look with ".sr-head" below.
+.home-head {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 2.5rem 0 1.25rem;
+
+  h2 {
+    margin: 0;
+    white-space: nowrap;
+    letter-spacing: 0.04em;
+
+    a {
+      color: var(--global-theme-color) !important;
+      text-decoration: none !important;
+    }
+  }
+
+  .home-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--global-divider-color);
+  }
+}
+
+.sr {
+  margin: 3rem 0 1rem;
+  --sr-line: color-mix(in srgb, var(--global-theme-color) 22%, var(--global-divider-color));
+
+  .sr-head {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+
+    h2 {
+      margin: 0;
+      white-space: nowrap;
+      color: var(--global-theme-color);
+      letter-spacing: 0.04em;
+    }
+  }
+
+  .sr-rule {
+    flex: 1;
+    height: 1px;
+    background: var(--global-divider-color);
+  }
+
+  .sr-count,
+  .sr-no {
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
+  }
+
+  .sr-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .sr-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--sr-line);
+    background: color-mix(in srgb, var(--global-text-color) 2%, var(--global-bg-color));
+    transition:
+      border-color 0.2s ease,
+      transform 0.2s ease;
+
+    &:hover {
+      border-color: color-mix(in srgb, var(--global-theme-color) 60%, transparent);
+      transform: translateY(-1px);
+    }
+
+    .sr-title {
+      transition: color 0.2s ease;
+    }
+
+    &:hover .sr-title {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .sr-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1.25rem;
+    border-bottom: 1px solid var(--sr-line);
+  }
+
+  .sr-venue {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+
+  .sr-mark {
+    width: 0.5rem;
+    height: 0.5rem;
+    flex: 0 0 auto;
+    background: var(--global-theme-color);
+  }
+
+  .sr-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25rem 1.25rem 1.1rem;
+  }
+
+  .sr-title {
+    font-size: 1.08rem;
+    font-weight: 500;
+    line-height: 1.45;
+    margin: 0 0 0.6rem;
+    color: var(--global-text-color);
+  }
+
+  .sr-authors {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--global-text-color-light);
+    margin: 0 0 0.9rem;
+
+    strong {
+      color: var(--global-text-color);
+      font-weight: 700;
+    }
+  }
+
+  .sr-summary {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--global-text-color);
+    border-left: 3px solid color-mix(in srgb, var(--global-theme-color) 45%, transparent);
+    padding-left: 0.9rem;
+    margin: 0 0 1.4rem;
+  }
+
+  .sr-foot {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+  }
+
+  .sr-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.6rem;
+      color: var(--global-theme-color);
+      background: color-mix(in srgb, var(--global-theme-color) 9%, transparent);
+      border: 1px solid color-mix(in srgb, var(--global-theme-color) 20%, transparent);
+    }
+  }
+
+  .sr-link {
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--global-text-color) !important;
+    border-bottom: 1px solid var(--global-theme-color);
+    padding-bottom: 0.1rem;
+    text-decoration: none !important;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--global-theme-color) !important;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .sr-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .sr-head {
+      gap: 1rem;
+    }
+  }
+}
+
+// =============================================================================
+// Site override: site-wide design language.
+// Square corners, thin tinted borders, small letter-spaced uppercase labels,
+// theme-colored section headings with a trailing rule. Matches the home page
+// ("selected research" cards, "get in touch" panel).
+// =============================================================================
+:root {
+  --site-line: color-mix(in srgb, var(--global-theme-color) 22%, var(--global-divider-color));
+  --site-tint: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+  --site-card: color-mix(in srgb, var(--global-text-color) 2%, var(--global-bg-color));
+}
+
+// --- Navigation -------------------------------------------------------------
+#navbar .navbar-menu-list > .nav-item > .nav-link {
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+
+  > i.fa-fw {
+    display: none;
+  }
+}
+
+#navbar .navbar-menu-list > .nav-item.active > .nav-link {
+  color: var(--global-theme-color) !important;
+  box-shadow: inset 0 -1px 0 var(--global-theme-color);
+}
+
+// --- Page header ------------------------------------------------------------
+.post-header {
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  .post-title {
+    font-weight: 300;
+    letter-spacing: 0.02em;
+  }
+
+  .post-description {
+    margin-bottom: 0;
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+}
+
+// --- Section headings inside page content: theme color + trailing rule ------
+.post article > h2,
+.post article > .clearfix > h2,
+.pj-head,
+.pubs-head {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.post article > h2,
+.post article > .clearfix > h2 {
+  color: var(--global-theme-color);
+  letter-spacing: 0.04em;
+  margin: 2.5rem 0 1.25rem;
+
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--global-divider-color);
+  }
+}
+
+.post article > hr {
+  display: none;
+}
+
+// projects + publications page section headers share the same treatment
+.pj-head,
+.pubs-head {
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 1rem !important;
+
+  h2 {
     color: var(--global-theme-color) !important;
+    font-weight: 300 !important;
+    font-size: 1.75rem !important;
+    letter-spacing: 0.04em !important;
+    white-space: nowrap;
+  }
+
+  &::after {
+    content: "";
+    flex: 1;
+    order: 1;
+    height: 1px;
+    background: var(--global-divider-color);
+  }
+
+  .pj-count {
+    order: 2;
+    font-size: 0.74rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+}
+
+.pj-blurb {
+  font-size: 0.9rem;
+}
+
+// --- Labels, badges, tags, buttons ------------------------------------------
+.pj-venue,
+.pubs .publications ol.bibliography li .abbr abbr,
+.pj-tags li {
+  border-radius: 0 !important;
+  font-size: 0.66rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase;
+}
+
+.pj-venue {
+  border-color: var(--site-line) !important;
+  background: var(--site-tint);
+}
+
+.pj-tags li {
+  color: var(--global-theme-color) !important;
+  background: var(--site-tint) !important;
+  border: 1px solid var(--site-line);
+  padding: 0.25rem 0.55rem !important;
+}
+
+.pubs .publications ol.bibliography li .abbr abbr {
+  background: var(--site-tint) !important;
+  border: 1px solid var(--site-line) !important;
+  padding: 0.4rem 0.5rem !important;
+
+  &.ms {
+    border-style: dashed !important;
+  }
+}
+
+.pubs .links .btn,
+.publications ol.bibliography li .links a.btn {
+  border-radius: 0 !important;
+  font-size: 0.66rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  padding: 0.35rem 0.8rem !important;
+}
+
+.pj-item {
+  border-radius: 0 !important;
+}
+
+.pj-thumb,
+.pubs .abbr .preview {
+  border-radius: 0 !important;
+}
+
+// --- CV page: cards with a labelled top bar ---------------------------------
+.cv .card {
+  border-radius: 0 !important;
+  border: 1px solid var(--site-line) !important;
+  background: var(--site-card) !important;
+
+  > .card-title {
+    margin: -1rem -1rem 1.25rem;
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--site-line);
+    font-size: 0.74rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+
+    &::before {
+      content: "";
+      width: 0.5rem;
+      height: 0.5rem;
+      background: var(--global-theme-color);
+    }
+  }
+
+  .badge,
+  .badge.danger-color-dark {
+    border-radius: 0 !important;
+    background-color: var(--site-tint) !important;
+    border: 1px solid var(--site-line);
+    color: var(--global-theme-color) !important;
+    font-size: 0.62rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.16em;
+    padding: 0.35rem 0.45rem;
+  }
+
+  .list-group-item {
+    background: transparent;
+  }
+}
+
+// --- Footer -----------------------------------------------------------------
+footer.sticky-bottom,
+footer.fixed-bottom {
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--global-text-color-light);
+}
+
+// --- Home page header + profile ---------------------------------------------
+.post-header:has(.phd-status) {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1.75rem;
+}
+
+.profile {
+  img,
+  .img-fluid {
+    border-radius: 0 !important;
+  }
+
+  // lift the photo so its top edge is level with the top of the status box under the name
+  @media (min-width: 576px) {
+    margin-top: -66px;
+  }
+
+  .more-info {
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    line-height: 1.9;
+    color: var(--global-text-color-light);
+    margin-top: 0.75rem;
+
+    a {
+      color: var(--global-theme-color);
+    }
   }
 }

@@ -1,13 +1,11 @@
-"ECCV":
+# Keyed by the bibtex `abbr` field. `url` turns the badge into a link; `color` is
+# overridden by the site stylesheet (badges use the theme color).
+"ECCV 2026 · Published":
   url: https://eccv.ecva.net/
-  color: "#00369f"
 
-"JNCA":
+"JNCA 2024 · Published":
   url: https://www.sciencedirect.com/journal/journal-of-network-and-computer-applications
-  color: "#e9711c"
 
-"Patent":
-  color: "#009f36"
+"U.S. Patent · Granted": {}
 
-"Patent App.":
-  color: "#6c757d"
+"U.S. Patent App. · Pending": {}

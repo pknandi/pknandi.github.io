@@ -1,0 +1,68 @@
+# Cards for the "selected research" section on the home page (_pages/about.md).
+# Listed in display order; numbering counts down from the number of entries.
+# `self` is the author name rendered in bold.
+
+self: Pranjal Kumar Nandi
+
+entries:
+  - title: "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation"
+    venue: CVPR 2027 · Under review
+    authors: [Md Mubtasim Ahasan, Pranjal Kumar Nandi, Aman Chadha, Amin Ahsan Ali, Md Mofijul Islam, A K M Mahbubur Rahman]
+    summary: >-
+      A causal model that generates continuous 3D co-speech motion from streaming audio without access to future audio,
+      with a look-ahead audit that exposes hidden future-audio dependencies in existing methods.
+    tags: [Generative Modeling, Multimodal]
+    link: { label: arXiv, url: "https://arxiv.org/abs/2612.12298" }
+
+  - title: "BaFCo: A Document Understanding Benchmark for Complex Bangla Form Comprehension"
+    venue: ECCV 2026 · Published
+    authors:
+      [
+        Abu Tyeb Azad,
+        Ishita Sur Apan,
+        Fahim Ahmed,
+        Sumaiya Karim Katha,
+        Ezharuddin Jubaer,
+        Armun Alam,
+        Pranjal Kumar Nandi,
+        Amin Ahsan Ali,
+        Aman Chadha,
+        Md Mofijul Islam,
+        AKM Mahbubur Rahman,
+      ]
+    summary: >-
+      200 Bangladeshi government forms with 16,382 annotated entities across 26 categories; frontier multimodal LLMs
+      still struggle to localize fine-grained entities.
+    tags: [Document AI, MLLMs]
+    link: { label: arXiv, url: "https://arxiv.org/abs/2607.05614" }
+
+  - title: "Task Offloading to Edge Cloud Balancing Utility and Cost for Energy Harvesting Internet of Things"
+    venue: JNCA 2024 · Elsevier
+    authors: [Pranjal Kumar Nandi, Md Rejaul Islam Reaj, Sujan Sarker, Md Abdur Razzaque, Md Mamun-or-Rashid, Palash Roy]
+    summary: >-
+      Formulates task offloading for energy-harvesting IoT as an NP-hard problem balancing latency, energy, and cost, and
+      solves it with SCOPE, a social-cognitive-optimization algorithm.
+    tags: [Optimization, Edge Computing]
+    link: { label: Paper, url: "https://doi.org/10.1016/j.jnca.2023.103766" }
+
+  - title: "AI/ML Method and System for Identifying and Redacting Personally Identifiable Information in a Monitored Environment"
+    venue: U.S. Patent · Granted 2025
+    authors:
+      [
+        David Lawrence Turock,
+        Justin Mark Brockie,
+        James Michael Kelly,
+        Richard Allen Robbins,
+        Md Rayed Bin Wahed,
+        Rafid Ameer Mahmud,
+        Meheraj Hossain,
+        Pranjal Kumar Nandi,
+        Heather Anne Turock,
+        Md. Asif Ali,
+        Jeremy Ian Schulman Robbins,
+      ]
+    summary: >-
+      Identifies and redacts personally identifiable information in care environments from real-time sensor data, using
+      person detection, segmentation, and multi-object tracking.
+    tags: [Computer Vision, Privacy]
+    link: { label: Patent, url: "https://patents.google.com/patent/US12462909B2" }

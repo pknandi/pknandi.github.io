@@ -22,7 +22,7 @@ cv:
         degree: B.Sc.
         date: 2021
         highlights:
-          - "Undergraduate research: Green Networking Research Group (advisor: Prof. Md. Abdur Razzaque)"
+          - "Undergraduate research: Green Networking Research Group (advisor: [Prof. Md. Abdur Razzaque](https://scholar.google.com/citations?user=1yMUb7wAAAAJ))"
 
     Academic Interests:
       - name: Research
@@ -35,7 +35,7 @@ cv:
         location: Dhaka, Bangladesh
         url: https://ccds.ai/
         start_date: 2025-03
-        summary: "Supervisors: Dr. A K M Mahbubur Rahman, Dr. Md Mofijul Islam, Aman Chadha"
+        summary: "Supervisors: [Dr. A K M Mahbubur Rahman](https://scholar.google.com/citations?user=qc0_e18AAAAJ), [Dr. Md Mofijul Islam](https://scholar.google.com/citations?user=FYy4ZxYAAAAJ), [Aman Chadha](https://scholar.google.com/citations?user=gPGQuBQAAAAJ)"
         highlights:
           - "**Streaming Speech-Driven 3D Motion Generation (April 2026 – Present):** Developing a causal multimodal generative model for continuous 3D co-speech motion synthesis from streaming audio without access to future audio context."
           - Investigating knowledge distillation and efficient inference strategies to improve motion realism and speech–motion alignment under streaming constraints.
@@ -73,7 +73,7 @@ cv:
         location: Dhaka, Bangladesh
         start_date: 2020-01
         end_date: 2022-01
-        summary: "Supervisor: Dr. Md. Abdur Razzaque, Professor & Chairman, Department of CSE, University of Dhaka"
+        summary: "Supervisor: [Dr. Md. Abdur Razzaque](https://scholar.google.com/citations?user=1yMUb7wAAAAJ), Professor & Chairman, Department of CSE, University of Dhaka"
         highlights:
           - Formulated an NP-hard combinatorial optimization problem for task offloading in mobile edge computing, balancing execution latency, energy consumption, and monetary cost for energy-harvesting IoT devices, resulting in a first-author publication.
           - Developed SCOPE, a Social Cognitive Optimization based algorithm, incorporating probabilistic binarization for discrete optimization and graph-based dependency modeling for parallel subtask execution across edge servers.

@@ -10,7 +10,7 @@ keywords: [Generative Modeling, Multimodal, Streaming]
 category: research
 ---
 
-**Center for Computational & Data Sciences (CCDS)** · April 2026 – present · Advisors: Dr. A K M Mahbubur Rahman, Dr. Md Mofijul Islam
+**Center for Computational & Data Sciences (CCDS)** · April 2026 – present · Advisors: [Dr. A K M Mahbubur Rahman](https://scholar.google.com/citations?user=qc0_e18AAAAJ), [Dr. Md Mofijul Islam](https://scholar.google.com/citations?user=FYy4ZxYAAAAJ)
 
 - Developing a **causal multimodal generative model** that produces continuous 3D co-speech motion from streaming audio, without access to future audio.
 - Investigating **knowledge distillation** and inference strategies that improve motion realism and speech alignment under streaming constraints.
