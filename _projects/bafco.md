@@ -1,9 +1,13 @@
 ---
 layout: page
 title: BaFCo
-description: A document understanding benchmark for complex Bangla forms (ECCV 2026)
+description: A document understanding benchmark for complex Bangla forms
 img: assets/img/publication_preview/bafco_data_diversity.png
 importance: 2
+org: CCDS
+period: "2025 – 2026"
+venue: ECCV 2026
+keywords: [Document Understanding, MLLMs, Benchmark]
 category: research
 related_publications: true
 ---

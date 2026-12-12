@@ -3,6 +3,8 @@ layout: page
 title: Decoded
 description: A single-player jigsaw puzzle game in C++
 importance: 4
+period: "2017"
+keywords: [C++, Game]
 category: undergraduate
 ---
 

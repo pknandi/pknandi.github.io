@@ -3,6 +3,10 @@ layout: page
 title: Streaming Speech-Driven 3D Motion
 description: Causal multimodal generation of co-speech 3D motion from streaming audio
 importance: 1
+org: CCDS
+period: "Apr 2026 – present"
+venue: Under review · CVPR 2027
+keywords: [Generative Modeling, Multimodal, Streaming]
 category: research
 ---
 

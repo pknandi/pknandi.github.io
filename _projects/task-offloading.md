@@ -1,14 +1,18 @@
 ---
 layout: page
 title: Task Offloading in Mobile Edge Cloud
-description: Task offloading optimization for energy-harvesting IoT devices (JNCA 2024)
+description: Task offloading optimization for energy-harvesting IoT devices
 img: assets/img/publication_preview/iot_offloading.png
 importance: 5
+org: University of Dhaka
+period: "2020 – 2022"
+venue: JNCA 2024
+keywords: [Optimization, Edge Computing, IoT]
 category: research
 related_publications: true
 ---
 
-**Green Networking Research Group, University of Dhaka** · Jan 2020 – Jun 2021 · Advisor: Prof. Md. Abdur Razzaque
+**Green Networking Research Group, University of Dhaka** · Jan 2020 – Jan 2022 · Advisor: Dr. Md. Abdur Razzaque
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">

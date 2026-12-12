@@ -3,6 +3,8 @@ layout: page
 title: Autonomous Traffic Monitoring
 description: IoT and edge computing for traffic monitoring and congestion control
 importance: 2
+period: "2018"
+keywords: [IoT, Fuzzy Neural Networks]
 category: undergraduate
 ---
 

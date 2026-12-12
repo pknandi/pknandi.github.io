@@ -3,4 +3,8 @@ github_users:
 
 repo_description_lines_max: 2
 
-github_repos: []
+github_repos:
+  - pknandi/SCOPE-A-Metaheuristic-based-offloading-decision-system
+  - pknandi/Decoded
+  - pknandi/Astronomical-Object-Database-Oracle-11g
+  - pknandi/Codes-and-stuffs

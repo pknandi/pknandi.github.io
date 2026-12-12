@@ -3,6 +3,10 @@ layout: page
 title: Privacy-Preserving Patient Monitoring
 description: Edge computer vision for care facilities, with a granted U.S. patent
 importance: 1
+org: Therap (BD) Ltd.
+period: "2021 – 2024"
+venue: U.S. Patent
+keywords: [Computer Vision, Edge AI, Privacy]
 category: industry
 related_publications: true
 ---

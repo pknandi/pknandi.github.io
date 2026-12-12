@@ -3,6 +3,8 @@ layout: page
 title: Sumobot
 description: An Arduino-based sumo robot
 importance: 3
+period: "2018"
+keywords: [Robotics, Arduino]
 category: undergraduate
 ---
 
